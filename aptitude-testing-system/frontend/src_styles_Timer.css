@@ -1,0 +1,65 @@
+/* Timer Component Styles */
+
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 2px solid #e0e0e0;
+}
+
+.timer.timer-warning {
+  background: rgba(255, 193, 7, 0.1);
+  border-color: #FFC107;
+}
+
+.timer.timer-critical {
+  background: rgba(244, 67, 54, 0.1);
+  border-color: #F44336;
+}
+
+.timer-display {
+  text-align: center;
+}
+
+.timer-text {
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+}
+
+.timer-label {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.timer-progress-container {
+  width: 100%;
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.timer-progress-bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.1s linear, background-color 0.3s ease;
+}
+
+.timer-warning {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 12px;
+  background: rgba(255, 152, 0, 0.2);
+  border-radius: 6px;
+  color: #FF6F00;
+  margin-top: 8px;
+  text-align: center;
+}
